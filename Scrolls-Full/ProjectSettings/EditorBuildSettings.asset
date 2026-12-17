@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Grove.unity
+    guid: ff2790ece6fe9f744bca320ebfda5f33
+  - enabled: 1
+    path: Assets/Scenes/Grove2.unity
+    guid: 32cc4e6adbdca2e318fab96ae9e36ff6
+  - enabled: 1
+    path: Assets/Scenes/Grove3.unity
+    guid: 982036a74c57aa9dedec37d7c93683dd
+  - enabled: 1
+    path: Assets/Scenes/Grove4.unity
+    guid: a89cdee9b847cc6d2f1b922eb25d3c92
+  - enabled: 1
+    path: Assets/Scenes/Grove5.unity
+    guid: 8169fbcdf27c492c22ac15ccbc078b03
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
